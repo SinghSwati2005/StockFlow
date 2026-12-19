@@ -135,7 +135,13 @@ screenshots/
 
 ```
 
-Only include screenshots that correspond to screens present in the submitted applications.
+## Screenshots
+
+![Login](screenshots/login.png)
+
+![Screenshot 2](screenshots/ab.jpeg)
+
+![Screenshot 3](screenshots/bb.jpeg)
 
 ## Submission contents
 
