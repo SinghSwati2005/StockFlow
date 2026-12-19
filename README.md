@@ -129,16 +129,10 @@ Add the screenshots you captured to the `screenshots/` folder before submission.
 
 ```text
 screenshots/
-├── web-dashboard.png
-├── web-products.png
-├── web-product-details.png
-├── web-categories.png
-├── web-inventory.png
-├── mobile-dashboard.png
-├── mobile-products.png
-├── mobile-product-details.png
-├── mobile-categories.png
-└── mobile-inventory.png
+├── login.png
+├── ab.jpeg
+├── bb.jpeg
+
 ```
 
 Only include screenshots that correspond to screens present in the submitted applications.
